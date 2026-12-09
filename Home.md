@@ -28,4 +28,4 @@ EasyTier 2.6.4 的 Windows 桌面管理器。用图形界面替代手写 TOML �
 
 ## 下载
 
-便携包见 [Releases](https://gitee.com/Ru_Liu/bintier/releases) 或仓库 `dist/` 目录：解压后双击 `bintier-desktop.exe`。TUN 组网需要以管理员身份运行。
+便携包见 [Releases](https://github.com/houdun-binge/bintier/releases) 或仓库 `dist/` 目录：解压后双击 `bintier-desktop.exe`。TUN 组网需要以管理员身份运行。
