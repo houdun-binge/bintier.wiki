@@ -29,3 +29,7 @@ EasyTier 2.6.4 的 Windows 桌面管理器。用图形界面替代手写 TOML �
 ## 下载
 
 便携包见 [Releases](https://github.com/houdun-binge/bintier/releases) 或仓库 `dist/` 目录：解压后双击 `bintier-desktop.exe`。TUN 组网需要以管理员身份运行。
+
+## 许可
+
+BinTier 代码以 MIT 许可发布。随包分发的 EasyTier 内核（LGPL-3.0）、Wintun、WinDivert 等第三方组件适用其各自上游许可证，详见仓库 `THIRD-PARTY-NOTICES.md`。
