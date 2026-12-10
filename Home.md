@@ -32,4 +32,4 @@ EasyTier 2.6.4 的 Windows 桌面管理器。用图形界面替代手写 TOML �
 
 ## 许可
 
-BinTier 代码以 MIT 许可发布。随包分发的 EasyTier 内核（LGPL-3.0）、Wintun、WinDivert 等第三方组件适用其各自上游许可证，详见仓库 `THIRD-PARTY-NOTICES.md`。
+BinTier 代码以 Apache-2.0 许可发布（含显式专利授权条款）。随包分发的 EasyTier 内核（LGPL-3.0）、Wintun、WinDivert 等第三方组件适用其各自上游许可证，详见仓库 `THIRD-PARTY-NOTICES.md`。
